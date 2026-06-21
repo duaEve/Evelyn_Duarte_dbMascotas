@@ -1,0 +1,78 @@
+:root {
+    --bg-color: #e0e8f5;
+    --text-color: #4a5568;
+    --shadow-dark: #b8c4d9;
+    --shadow-light: #ffffff;
+    --accent-color: #4f46e5;
+}
+
+body {
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 20px;
+}
+
+.neu-container {
+    max-width: 900px;
+    margin: 40px auto;
+}
+
+/* Tarjetas Neumórficas */
+.neu-card {
+    background: var(--bg-color);
+    border-radius: 20px;
+    box-shadow: 9px 9px 16px var(--shadow-dark), -9px -9px 16px var(--shadow-light);
+    padding: 30px;
+    margin-bottom: 30px;
+}
+
+/* Inputs / Desplegables Hundidos */
+.neu-input {
+    width: 100%;
+    padding: 12px 15px;
+    border: none;
+    outline: none;
+    background: var(--bg-color);
+    border-radius: 10px;
+    box-shadow: inset 5px 5px 10px var(--shadow-dark), inset -5px -5px 10px var(--shadow-light);
+    color: var(--text-color);
+    box-sizing: border-box;
+    margin-bottom: 15px;
+}
+
+/* Botones Extruidos que se hunden al hacer clic */
+.neu-btn {
+    border: none;
+    outline: none;
+    padding: 12px 25px;
+    background: var(--bg-color);
+    color: var(--accent-color);
+    font-weight: bold;
+    border-radius: 10px;
+    box-shadow: 5px 5px 10px var(--shadow-dark), -5px -5px 10px var(--shadow-light);
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.neu-btn:active {
+    box-shadow: inset 3px 3px 6px var(--shadow-dark), inset -3px -3px 6px var(--shadow-light);
+}
+
+.neu-btn-danger {
+    color: #dc2626;
+}
+
+/* Tablas Modernas */
+.neu-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+.neu-table th, .neu-table td {
+    padding: 12px;
+    text-align: left;
+    border-bottom: 1px solid #cbd5e1;
+}
